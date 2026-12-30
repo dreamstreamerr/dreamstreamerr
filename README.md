@@ -18,7 +18,7 @@ Currently, I'm expanding my knowledge of Machine Learning and Data Science, expl
 
 **Backend:** Django, Flask
 
-**Machine Learning & Data Science:** NumPy, Pandas, Scikit-learn *(add libraries as you gain practical experience)*
+**Machine Learning & Data Science:** NumPy, Pandas, Scikit-learn 
 
 **Databases:** SQLite, MySQL, PostgreSQL
 
