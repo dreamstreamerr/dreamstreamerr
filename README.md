@@ -1,38 +1,29 @@
+# Hi, I'm Salma Ajami 👋
 
-# Salma Ajami
+I'm a Computer Engineering graduate from Iran with a strong interest in Python development, Machine Learning, and Data Science.
 
-👋 Hi, I'm Salma Ajami.
+My background is primarily in backend development with Python and Django, where I've worked on building web applications and backend projects.
 
-## About Me
+Currently, I'm expanding my knowledge of Machine Learning and Data Science, exploring data-driven approaches and working on practical projects to strengthen my skills.
 
-Hey there! I’m a Computer Engineering student from Golestan, Iran, and I’ve got a real passion for web development and software engineering.
-I mainly work with Python and Django, but I’ve also got hands-on experience with HTML, CSS, and a bit of JavaScript. I’ve deployed Django projects on Linux systems like Debian.
+### What I'm working on
+- 📊 Learning Machine Learning and Data Science
+- 🐍 Improving my Python and backend development skills
+- 🌐 Building web applications with Django
+- 🤖 Exploring practical applications of Machine Learning
 
-Right now, I’m working on leveling up my backend development skills and building projects that push me to grow and learn more. I’m also diving into the world of machine learning and exploring its possibilities.
+### Technical Skills
 
-Currently, I’m enhancing my skills in backend development and building meaningful projects that challenge me to grow.
+**Languages:** Python, JavaScript, HTML, CSS
 
-## 🛠️ Tech Stack
+**Backend:** Django, Flask
 
-### 💻 Programming Languages
- ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)  ![HTML](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat-square)  ![CSS](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat-square)  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square)
+**Machine Learning & Data Science:** NumPy, Pandas, Scikit-learn *(add libraries as you gain practical experience)*
 
-### 🖥️ Frameworks & Libraries
- ![Django](https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white&style=flat-square)  ![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white&style=flat-square)
+**Databases:** SQLite, MySQL, PostgreSQL
 
-### ⚙️ Tools & Platforms
- ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat-square)  ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat-square)  ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white&style=flat-square)  ![Debian](https://img.shields.io/badge/-Debian-A81D33?logo=debian&logoColor=white&style=flat-square)
+**Tools:** Git, GitHub, Linux, Docker *(if applicable)*
 
-### 🗄️ Databases
- ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square)
- ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square)
+### Let's Connect
 
-
-
-## Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&size=large)](https://www.linkedin.com/in/salma-a-8581642bb?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-[![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white&size=small)](https://t.me/salma_ajami)
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=flat-square)](mailto:salmaajami7@gmail.com)
----
-
+📧 Email: salmaajami7@gmail.com
