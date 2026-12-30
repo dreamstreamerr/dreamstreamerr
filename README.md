@@ -1,29 +1,48 @@
 # Hi, I'm Salma Ajami 👋
 
-I'm a Computer Engineering graduate from Iran with a strong interest in Python development, Machine Learning, and Data Science.
+I'm a Computer Engineering graduate from Iran with a background in Python and Django development and a growing focus on Machine Learning and Data Science.
 
-My background is primarily in backend development with Python and Django, where I've worked on building web applications and backend projects.
+I've worked on backend development and web application projects using Django. Currently, I'm deepening my knowledge of Machine Learning, exploring data-driven solutions, and building practical projects.
 
-Currently, I'm expanding my knowledge of Machine Learning and Data Science, exploring data-driven approaches and working on practical projects to strengthen my skills.
+### 🚀 What I'm Working On
 
-### What I'm working on
-- 📊 Learning Machine Learning and Data Science
-- 🐍 Improving my Python and backend development skills
-- 🌐 Building web applications with Django
-- 🤖 Exploring practical applications of Machine Learning
+- 📊 Exploring Machine Learning and Data Science
+- 🐍 Strengthening my Python programming skills
+- 🌐 Developing backend applications with Django
+- 🤖 Applying Machine Learning concepts to real-world problems
 
-### Technical Skills
+### 🛠️ Tech Stack
 
-**Languages:** Python, JavaScript, HTML, CSS
+**Languages**
 
-**Backend:** Django, Flask
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+</p>
 
-**Machine Learning & Data Science:** NumPy, Pandas, Scikit-learn 
+**Backend Development**
 
-**Databases:** SQLite, MySQL, PostgreSQL
+<p>
+  <img src="https://skillicons.dev/icons?i=django,flask" />
+</p>
 
-**Tools:** Git, GitHub, Linux, Docker *(if applicable)*
+**Machine Learning & Data Science**
 
-### Let's Connect
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" />
+</p>
 
-📧 Email: salmaajami7@gmail.com
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker" />
+</p>
+
+### 📫 Let's Connect
+
+- Email: [salmaajami7@gmail.com](mailto:salmaajami7@gmail.com)
